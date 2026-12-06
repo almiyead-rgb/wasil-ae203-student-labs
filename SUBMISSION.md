@@ -18,14 +18,48 @@
 
 **إذا لم يظهر التنزيل التلقائي:** افتح تبويب **Files** في Colab، ثم مجلد `wasil-ae203-ba00f32a` → `labs`، واختر الملف من القائمة ثم **Download**. تأكد أن اسم الملف الصحيح ظهر في تنزيلات جهازك قبل إغلاق الجلسة.
 
-## 2. جهّز مستودع فريقك
+<a id="daily-commits"></a>
 
-- فكّ ضغط `Wasil_Day4.zip` وارفع **محتوياته** إلى مستودع فريقك مع الحفاظ على بنية الملفات. لا تجعل الـZIP هو الملف الوحيد الذي يستطيع المراجع قراءته.
-- تأكد أن المراجع يقدر يفتح `README.md`، وملف إعدادات الفريق `project.json`، وملفات تشغيل الخدمة واختبارها، وسجل `runs.jsonl`، ومجلد `evidence/`.
-- حدّث الـREADME: وضّح فكرة «واصل»، وكيف تشغّله، وما الإعداد الذي اخترته، وما الحالة التي تغيّرت بين التشغيلين، وما حدود المحاكاة. أضف أمثلة تشغيل بالعربي والإنجليزي، واذكر مساهمات الفريق. انسب المشروع إلى مقرر **AE-203** واذكر [أكاديمية سدايا](https://github.com/SDAIAAcademy).
-- احفظ الـCommits التي توضّح تقدم الفريق، ووثّق نسخة التسليم بوسم `v1.0` كما في متطلبات الدفعة. شارك نواتج فريقك فقط؛ لا ترفع مفاتيح API أو بيانات شخصية أو ملفات اعتماد.
+## 2. سوِّ Commit في نهاية كل يوم
 
-## 3. تحقّق قبل الإرسال
+**الـCommit يحفظ التغيير في سجل GitHub.** حفظ الدفتر في Drive أو تنزيل ZIP ما يسوي Commit. وملفات ZIP للأيام 1–3 تنقل شغلك بين اللابات؛ احتفظ بها عندك ولا تحتاج ترفعها إلى GitHub.
+
+**مرة واحدة في اليوم الأول:** أنشئ مستودعًا جديدًا باسم مثل `wasil-team-yourname` من **New repository**، وفعّل إضافة **README** حتى يبدأ عندك فرع جاهز. اشتغل في نفس مستودع فريقك طوال الدورة، وليس في مستودع الدورة أو مستودع سدايا. اختَر صلاحية المستودع وفق تعليمات المدربة، واستخدم البيانات التدريبية فقط. إذا كنتم فريقًا، يكفي سجل مشترك في مستودع الفريق وتوثيق المساهمات.
+
+**كل يوم بعد التطبيق:**
+
+1. افتح `README.md` في **مستودع فريقك** واضغط رمز القلم. أضف تحت عنوان «سجل التقدم» سطرًا بعنوان اليوم: **وش بنيت؟ وش النتيجة اللي تحققت منها؟** مثال: «اليوم الثاني: ضبطنا حد خطوات الوكيل إلى 4 وشغّلنا اختبار الأدوات».
+2. اضغط **Commit changes…** واكتب رسالة من الجدول أو رسالة تصف شغلك. في مستودع فريقك، اختر الحفظ في الفرع الرئيسي إذا كان مسموحًا. إذا كان الفرع محميًا، احفظ في فرع جديد وافتح **Pull Request** وادمجه حتى يظهر التغيير في الفرع الرئيسي.
+3. ارجع للصفحة الرئيسية للمستودع وتأكد أن التعديل ظاهر وأن رسالتك موجودة في **Commits**. إذا رغبت في حفظ دفتر معدّل كدليل، نزّله من Colab عبر **File → Download → Download .ipynb** وارفعه من **Add file → Upload files** بعد مراجعة الخلايا ومخرجاتها. لا تنشر مفاتيح API أو بيانات شخصية.
+
+| اليوم | وش تسجّل في GitHub؟ | مثال لرسالة الـCommit | وش تحتفظ به على جهازك؟ |
+|---|---|---|---|
+| 1 | تعديل تعليمات واصل ونتيجة اختبارها بعد إكمال 1.4 | `Day 1: Record prompt tests` | `Wasil_Day1.zip` من 1.3 |
+| 2 | نتيجة اختبار الأدوات وحد خطوات الوكيل | `Day 2: Record tool and step-limit tests` | `Wasil_Day2.zip` من 2.4 |
+| 3 | عتبة الامتناع ومثال على استشهاد أو امتناع صحيح | `Day 3: Record retrieval and abstention checks` | `Wasil_Day3.zip` من 3.4 |
+| 4 | ملفات المشروع النهائي ونتيجة التقييم والاختبار | `Day 4: Add final Wasil project` | `Wasil_Day4.zip` من 4.4 |
+
+[شرح رفع الملفات وتسجيلها من GitHub](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).
+
+<a id="day4-submit"></a>
+
+## 3. سلّم المشروع كاملًا في اليوم الرابع
+
+1. نزّل `Wasil_D4_A.json` و`Wasil_D4_B.json` و`Wasil_D4_C.json` من اللابات 4.1–4.3. في آخر خلية من [لاب 4.4 في Colab](https://colab.research.google.com/github/almiyead-rgb/wasil-ae203-student-labs/blob/main/labs/student/D4_4_service.ipynb)، ارفع **الأربعة معًا**: الأدلة الثلاثة و`Wasil_Day3.zip`. نزّل الحزمة الناتجة `Wasil_Day4.zip`.
+2. فك الضغط على جهازك. إذا كانت الحزمة تحتوي على مجلد خارجي، افتحه وارفع **الملفات والمجلدات الموجودة داخله** إلى جذر مستودع فريقك عبر **Add file → Upload files**. اسحب المجلدات كما هي حتى لا تضيع مسارات الملفات؛ تأكد مثلًا أن ملفات الأدلة ما زالت داخل `evidence/`. لا ترفع ZIP فقط ولا تضع الملفات كلها في مجلد إضافي.
+3. إذا ظهر `README.md` جديد من الحزمة، ادمج **تعليمات تشغيله** مع **سجل تقدمك** قبل الـCommit النهائي. اذكر فكرة واصل، كيفية تشغيله، الإعداد الذي اخترته، الحالة التي تغيّرت بين التشغيلين أو أن النتائج لم تختلف، وحدود المحاكاة. أضف أمثلة تشغيل بالعربي والإنجليزي، واذكر مساهمات الفريق وانسب المادة المرجعية إلى [أكاديمية سدايا](https://github.com/SDAIAAcademy).
+4. اضغط **Commit changes**. افتح ملفات المشروع من GitHub وتأكد أن `README.md` و`project.json` و`runs.jsonl` وملفات الخدمة والاختبارات ومجلد `evidence/` موجودة وقابلة للقراءة. نفّذ قائمة التحقق أدناه قبل تثبيت النسخة.
+5. ثبّت النسخة بعد اكتمالها: **Releases → Draft a new release → Choose a tag**، أنشئ `v1.0` واختر الفرع الذي يحتوي على الـCommit النهائي. اكتب عنوانًا مثل `Wasil v1.0`. إذا كانت هذه طريقة إرفاق الحزمة المعتمدة لدى الدفعة، أرفق **`Wasil_Day4.zip` نفسه** قبل **Publish release**. ملف **Source code (zip)** الذي يولّده GitHub تلقائيًا ليس حزمة لاب 4.4. [خطوات إنشاء إصدار في GitHub](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
+6. أرسل عبر القناة التي تحددها المدربة: **رابط مستودع الفريق، رابط إصدار `v1.0`، وحزمة `Wasil_Day4.zip` بالطريقة المعتمدة**. الـCommit أو نشر الإصدار وحده ما يعني أنك سلّمت للمدربة.
+
+**نموذج رسالة التسليم:**
+
+> الفريق: [اسم الفريق]  
+> المستودع: [الرابط]  
+> الإصدار: [رابط v1.0]  
+> الحزمة: [مرفقة / رابط الحزمة بالطريقة المعتمدة]
+
+## 4. تحقّق قبل الإرسال
 
 - [ ] الملف النهائي ناتج من لاب **4.4**، وليس ملف تقدم من يوم سابق.
 - [ ] يحتوي `runs.jsonl` على تشغيلين على مجموعة الحالات نفسها، وتظهر فيه إعداداتك ونتائجها. إذا تساوت العتبتان فهذا فحص لتكرار النتيجة، وليس مقارنة بين إعدادين مختلفين.
@@ -39,4 +73,4 @@
 
 ## Quick checklist in English
 
-Open the student edition. Keep each ZIP checkpoint. In Lab 4.4, upload the Day 3 ZIP plus all three JSON evidence files together. Download and extract the final ZIP, check the service and run log, push the extracted project to your team repository, and verify that your reviewer can open it.
+Commit a short progress note to your team repository each day. Keep the Day 1–3 ZIP checkpoints on your device. In Lab 4.4, upload the Day 3 ZIP and all three evidence JSON files together. Download and extract the final ZIP, commit the extracted project, verify the service and run log, tag the final commit as `v1.0`, and submit the links and final ZIP using the instructor’s designated channel.
