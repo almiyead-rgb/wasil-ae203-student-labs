@@ -1,0 +1,114 @@
+[
+  {
+    "id": "1.1",
+    "student_path": "labs/student/D1_1_tokens_cost.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D1_1_tokens_cost.ipynb",
+    "code_cells": 14,
+    "sha256": "616ada6678e062bfb60eca6586f3cc1e73b3fc347ae25b30185bb3c83630cb83"
+  },
+  {
+    "id": "1.2",
+    "student_path": "labs/student/D1_2_three_shapes.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D1_2_three_shapes.ipynb",
+    "code_cells": 13,
+    "sha256": "4cb8f9246acc40e10ef2aabd49a158068849f58565a288bc26111893f962be98"
+  },
+  {
+    "id": "1.3",
+    "student_path": "labs/student/D1_3_prompt_versions.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D1_3_prompt_versions.ipynb",
+    "code_cells": 13,
+    "sha256": "9e566b899558039720cabaf9bcfdbcf6b42c7187770a0d48a110e5a8735c3a10"
+  },
+  {
+    "id": "1.4",
+    "student_path": "labs/student/D1_4_retries.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D1_4_retries.ipynb",
+    "code_cells": 13,
+    "sha256": "ea31480cbebf8242db36d87e627b9912821aef950096a1aa95df48155cb363f7"
+  },
+  {
+    "id": "2.1",
+    "student_path": "labs/student/D2_1_schemas.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D2_1_schemas.ipynb",
+    "code_cells": 12,
+    "sha256": "aa2dc0fe1fe10bd878156719ec01c5b3ec72b8476272a4ac08ec51dbf2dc56f5"
+  },
+  {
+    "id": "2.2",
+    "student_path": "labs/student/D2_2_repair_fallback.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D2_2_repair_fallback.ipynb",
+    "code_cells": 12,
+    "sha256": "42080d52ffee723d60d668e713bfb51940c4fba8dc92f0020d27cd14281e9746"
+  },
+  {
+    "id": "2.3",
+    "student_path": "labs/student/D2_3_tool_calling.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D2_3_tool_calling.ipynb",
+    "code_cells": 13,
+    "sha256": "40331f7a44b0102a9da18324c2471801e37bcc8ac53b9fc618e86126aafdc03d"
+  },
+  {
+    "id": "2.4",
+    "student_path": "labs/student/D2_4_workflow_agent.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D2_4_workflow_agent.ipynb",
+    "code_cells": 13,
+    "sha256": "69c96c85b29e311f9a83eadd3129239cd45604f08d1a19efc4b0c4e2f798dbe4"
+  },
+  {
+    "id": "3.1",
+    "student_path": "labs/student/D3_1_chunking.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D3_1_chunking.ipynb",
+    "code_cells": 12,
+    "sha256": "64f142ab30881a21a28a37dc5ab0eeeffb60151fa04a6852b6641e12cf3be74f"
+  },
+  {
+    "id": "3.2",
+    "student_path": "labs/student/D3_2_search.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D3_2_search.ipynb",
+    "code_cells": 12,
+    "sha256": "020d9f53736f4a5fa03c92d6af2e1d817d3dea367ab76584ed944e117289e8fe"
+  },
+  {
+    "id": "3.3",
+    "student_path": "labs/student/D3_3_citations.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D3_3_citations.ipynb",
+    "code_cells": 12,
+    "sha256": "b22e7fe274b379288943abbc4f9be01bbbe0c24e782e0e981539b3e3b5e4a808"
+  },
+  {
+    "id": "3.4",
+    "student_path": "labs/student/D3_4_abstention.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D3_4_abstention.ipynb",
+    "code_cells": 13,
+    "sha256": "8e875ed31feaee683d7b3aace797887d6a4eb9ca09abce5a0568373cabde3b77"
+  },
+  {
+    "id": "4.1",
+    "student_path": "labs/student/D4_1_eval_set.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D4_1_eval_set.ipynb",
+    "code_cells": 12,
+    "sha256": "d9327205cbfa32bcdbb24e536be8fb68412457511e633ab630c04b73a3e9e40b"
+  },
+  {
+    "id": "4.2",
+    "student_path": "labs/student/D4_2_grader.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D4_2_grader.ipynb",
+    "code_cells": 12,
+    "sha256": "ce8e628bbebbb94c4af0fc590655ddcd254bd3221ef158230f3e1dcf077971aa"
+  },
+  {
+    "id": "4.3",
+    "student_path": "labs/student/D4_3_safety_checks.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D4_3_safety_checks.ipynb",
+    "code_cells": 13,
+    "sha256": "e459ee97c609b930a081068685b9e99ffbdd1e2c09692271b92ad50ffba05b10"
+  },
+  {
+    "id": "4.4",
+    "student_path": "labs/student/D4_4_service.ipynb",
+    "official_reference": "https://github.com/SDAIAAcademy/ae-203/blob/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/solutions/D4_4_service.ipynb",
+    "code_cells": 17,
+    "sha256": "5e321ea5977e23e124ef055df6b2e42a0a4ffdc4f455c3ed1d5db6f734a9076f"
+  }
+]
