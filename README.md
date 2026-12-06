@@ -2,6 +2,8 @@
 
 **أربعة أيام، مشروع واحد.** تبني مساعدًا تجريبيًا لركاب «درب» خطوة بخطوة. ابدأ بدفتر المتدرب، واحتفظ بالملف الذي ينقلك إلى اليوم التالي.
 
+[**Open the Wasil student portal · English**](https://almiyead-rgb.github.io/wasil-ae203-student-labs/#start)
+
 ## ابدأ هنا | Start here
 
 1. من جدول يومك أدناه، اضغط **Open in Colab** لفتح **نسخة المتدرب**. احفظ نسخة شخصية باستخدام **File → Save a copy in Drive**.
