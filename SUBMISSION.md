@@ -18,7 +18,7 @@
 
 **إذا لم يظهر التنزيل التلقائي:** افتح تبويب **Files** في Colab، ثم مجلد `wasil-ae203-ba00f32a` → `labs`، واختر الملف من القائمة ثم **Download**. تأكد أن اسم الملف الصحيح ظهر في تنزيلات جهازك قبل إغلاق الجلسة.
 
-<a id="daily-commits"></a>
+<a name="daily-commits"></a>
 
 ## 2. سوِّ Commit في نهاية كل يوم
 
@@ -41,7 +41,7 @@
 
 [شرح رفع الملفات وتسجيلها من GitHub](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).
 
-<a id="day4-submit"></a>
+<a name="day4-submit"></a>
 
 ## 3. سلّم المشروع كاملًا في اليوم الرابع
 
