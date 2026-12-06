@@ -4,6 +4,8 @@
 
 [**Open the Wasil student portal · English**](https://almiyead-rgb.github.io/wasil-ae203-student-labs/#start)
 
+**Optional: [Use one Colab notebook for all four days](ONE_NOTEBOOK.md).** The separate labs below are unchanged. Choose one route; the single notebook does not use daily ZIP transfers.
+
 ## ابدأ هنا | Start here
 
 1. من جدول يومك أدناه، اضغط **Open in Colab** لفتح **نسخة المتدرب**. احفظ نسخة شخصية باستخدام **File → Save a copy in Drive**.
