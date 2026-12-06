@@ -1,12 +1,27 @@
 # واصل | Wasil · AE-203
 
-أربعة أيام، مشروع واحد. نفّذ دفاتر المتدرب بالترتيب واحتفظ بملف الانتقال الذي ينشئه مشروعك. روابط **مرجع سدايا** للنظر في المادة الأصلية وليست بديلًا عن **نسخة المتدرب** التي تحفظ تقدمك.
+**أربعة أيام، مشروع واحد.** تبني مساعدًا تجريبيًا لركاب «درب» خطوة بخطوة. ابدأ بدفتر المتدرب، واحتفظ بالملف الذي ينقلك إلى اليوم التالي.
 
-**Start here.** Choose your student notebook below. Open the student copy directly in Colab. If the browser cannot open the direct link, use the GitHub file link to download it and upload it via Colab → **File → Upload notebook**. Select a CPU runtime and run cells from the top. The student notebooks start in scripted simulation; no API key or paid plan is needed. Internet access is needed for initial setup.
+## ابدأ هنا | Start here
 
-**مهم:** حفظ الدفتر لا يحفظ ملفات الجلسة. نزّل ملفات المشروع قبل إغلاق الجلسة. اجعل البيانات تجريبية ولا ترفع مفاتيح أو بيانات ركاب حقيقية.
+1. من جدول يومك أدناه، اضغط **Open in Colab** لفتح **نسخة المتدرب**. احفظ نسخة شخصية باستخدام **File → Save a copy in Drive**.
+2. اختر بيئة **CPU**، وشغّل الخلايا من البداية. تعمل نسخة المتدرب بالمحاكي `scripted`، دون مفتاح API أو اشتراك مدفوع. تحتاج اتصالًا بالإنترنت لتشغيل Colab وتنزيل التبعيات أول مرة. **لا تضف مفتاحًا للمختبرات.**
+3. قبل إغلاق الجلسة، نزّل ملف التقدم أو الأدلة المذكورة في الجدول. **حفظ الدفتر في Drive لا يحفظ ملفات الجلسة.**
 
-**لمقارنة نتائجك:** افتح [نتائج التشغيل المرجعية للابات الـ16](RUN_RESULTS.md).
+إذا ما فتح رابط Colab، افتح **GitHub file**، نزّل ملف `.ipynb`، ثم ارفعه من **File → Upload notebook** في Colab. روابط **SDAIA reference** للرجوع إلى الأصل؛ استخدم نسخة المتدرب لإنجاز المشروع. استخدم بيانات التدريب فقط، ولا ترفع مفاتيح أو بيانات حقيقية.
+
+## خطة الأيام | Your four-day path
+
+| اليوم | ماذا ستبني؟ | ماذا تحتفظ به؟ | قاموس اليوم |
+|---|---|---|---|
+| 1 | هوية المساعد وتعليماته واختبارها | `Wasil_Day1.zip` من **1.3**، ثم أكمل **1.4** | [Agent, prompts & reliability](glossary/day-1.md) |
+| 2 | استخراج تفاصيل البلاغ واستدعاء الأدوات | ارفع ملف اليوم الأول في **2.4** ثم نزّل `Wasil_Day2.zip` | [Schemas, tools & agent loop](glossary/day-2.md) |
+| 3 | البحث في السياسات والاستشهاد والامتناع | ارفع ملف اليوم الثاني في **3.4** ثم نزّل `Wasil_Day3.zip` | [RAG, citations & thresholds](glossary/day-3.md) |
+| 4 | تقييم المساعد واختبار خدمته وتسليمها | في **4.4** ارفع ملف اليوم الثالث وأدلة **A وB وC** الناتجة من **4.1–4.3**، ثم نزّل `Wasil_Day4.zip` | [Evaluation, safety & service](glossary/day-4.md) |
+
+**لمقارنة نتائجك:** افتح [نتائج التشغيل المرجعية للابات الـ16](RUN_RESULTS.md). قارن بنفس الإعدادات، ولا تنسخ الأرقام إلى تقريرك. اختلاف النتيجة بعد تغيير الحالات أو الإعدادات ممكن ومفيد إذا فسّرت سببه.
+
+> **Quick start in English:** Open today’s student notebook, save your own copy, select a CPU runtime, and run from the first cell. Download the listed handoff file before closing Colab. The Academy notebooks are reference material; the student copies contain the cumulative project steps.
 
 ### قبل أول لاب: Colab وGitHub
 
@@ -18,7 +33,9 @@
 - [رفع ملف إلى جلسة Colab](https://www.youtube.com/watch?v=M9a8ln7UwBg) **(EN)**: لتفهم الرفع قبل استعادة ملفات `Wasil_DayN.zip`. في واصل استخدم نافذة الاختيار التي تظهر من خلية الانتقال.
 
 ## Day 1 | اليوم 1
-Download `Wasil_Day1.zip` after **1.3**. Keep it for Day 2.
+ابدأ باللاب 1.1. بعد لاب 1.3 نزّل `Wasil_Day1.zip`، ثم أكمل 1.4 قبل الانتقال لليوم الثاني.
+
+**راجع المصطلحات:** [قاموس اليوم 1، تعريف إنجليزي وشرح عربي](glossary/day-1.md).
 
 | Lab | Student notebook | SDAIA reference |
 |---|---|---|
@@ -34,7 +51,9 @@ Download `Wasil_Day1.zip` after **1.3**. Keep it for Day 2.
 - [إعادة المحاولة عند أخطاء API](https://www.youtube.com/watch?v=Th6q-IoueXk) **(EN · توسّع)**: بعد لاب 1.4: ركّز على الحد الأقصى للمحاولات وزيادة الانتظار. مكتبة الفيديو ليست مطلوبة في واصل.
 
 ## Day 2 | اليوم 2
-Upload the Day 1 ZIP in **2.4** and download `Wasil_Day2.zip`.
+في آخر خلية من 2.4 ارفع `Wasil_Day1.zip`، واختر حد خطوات الوكيل، ثم نزّل `Wasil_Day2.zip`.
+
+**راجع المصطلحات:** [قاموس اليوم 2، تعريف إنجليزي وشرح عربي](glossary/day-2.md).
 
 | Lab | Student notebook | SDAIA reference |
 |---|---|---|
@@ -49,7 +68,9 @@ Upload the Day 1 ZIP in **2.4** and download `Wasil_Day2.zip`.
 - [الفرق بين سير عمل ثابت ووكيل](https://www.youtube.com/watch?v=zKMArW0Kk3k) **(EN)**: قبل لاب 2.4: قارن مسارًا ثابتًا بحلقة تختار الخطوة التالية ضمن حد معيّن.
 
 ## Day 3 | اليوم 3
-Upload the Day 2 ZIP in **3.4** and download `Wasil_Day3.zip`.
+في آخر خلية من 3.4 ارفع `Wasil_Day2.zip` واحفظ العتبة اللي اخترتها في `Wasil_Day3.zip`.
+
+**راجع المصطلحات:** [قاموس اليوم 3، تعريف إنجليزي وشرح عربي](glossary/day-3.md).
 
 | Lab | Student notebook | SDAIA reference |
 |---|---|---|
@@ -65,7 +86,9 @@ Upload the Day 2 ZIP in **3.4** and download `Wasil_Day3.zip`.
 - [تشخيص الاستشهاد الخاطئ في RAG](https://www.youtube.com/watch?v=L8YvmYmstEw) **(EN)**: للّابين 3.3–3.4: المرجع الموجود لا يكفي إذا كان لا يسند الإجابة. جرّب في واصل متى يكون الامتناع أنسب.
 
 ## Day 4 | اليوم 4
-Download evidence A, B and C from **4.1–4.3**. In **4.4**, upload those three JSON files and the Day 3 ZIP. Download `Wasil_Day4.zip`.
+نزّل الأدلة A وB وC من 4.1–4.3. في 4.4 ارفع الأدلة الثلاثة و`Wasil_Day3.zip` معًا. نزّل `Wasil_Day4.zip` وتحقق منه قبل التسليم.
+
+**راجع المصطلحات:** [قاموس اليوم 4، تعريف إنجليزي وشرح عربي](glossary/day-4.md).
 
 | Lab | Student notebook | SDAIA reference |
 |---|---|---|
