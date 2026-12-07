@@ -22,6 +22,6 @@ Choose **one** route. This is the same four-day cumulative project in one notebo
 
 1. Finish Labs 4.1–4.4. The final cell automatically uses the Day 3 settings and the three Day 4 activity records, runs service checks and exports `Wasil_Day4.zip`. If the download does not start, use **Files → wasil-ae203-ba00f32a → labs → Wasil_Day4.zip → Download**.
 2. Download the executed notebook through **File → Download → Download .ipynb**. Extract the final ZIP. Commit the extracted project and executed notebook to your team repository, keeping the generated run instructions, your progress notes and the original folder structure. Verify `project.json`, `evidence/`, the service, tests and `runs.jsonl`.
-3. Tag the final commit `v1.0`. Send the team repository link, the release link and the actual final ZIP via the instructor's designated channel. Follow [the existing submission guide from the extract step onward](SUBMISSION.md#day4-submit); skip its four-file upload step, which is only for the separate labs.
+3. Tag the final commit `v1.0`. Send the team repository link, the release link and the actual final ZIP via the instructor's designated channel. See [the shared instructions after export](SUBMISSION.md#after-export).
 
 Use synthetic training examples only. Do not upload keys or personal data. Reference results are for comparison, not a passing grade.
